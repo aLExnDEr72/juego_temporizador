@@ -24,7 +24,7 @@ jobs:
         run: pyinstaller --onefile --noconsole temporizador_juego.py
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: TemporizadorJuegoEXE
           path: dist/*.exe
